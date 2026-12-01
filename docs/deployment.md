@@ -189,7 +189,9 @@ From now on, every push to `main` and every daily run updates `/var/www/cestlavi
 3. Replace **only** the block(s) for `cestlavie-frankfurt.de` and `www.cestlavie-frankfurt.de`
    (the "Coming soon" block) with the two blocks below. Do not touch other blocks or the global
    options block at the top. If the old block has lines you added on purpose (for example `log`),
-   keep them in the new `cestlavie-frankfurt.de` block. Each domain may appear in only one block.
+   keep them in the new `cestlavie-frankfurt.de` block.
+   Exception: the privacy policy says no access logs are kept, so do **not** keep a `log` line (or first
+   change `legal.server_logs` in `data/site.json`). Each domain may appear in only one block.
 
    ```caddyfile
    cestlavie-frankfurt.de {

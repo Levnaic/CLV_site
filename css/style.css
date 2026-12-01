@@ -702,6 +702,12 @@ address strong { color: var(--text); font: 800 1.35rem/1.2 var(--font-head); tex
 .legal h2 { font-size: 1.8rem; margin-top: 2.25rem; color: var(--accent-text); }
 .legal p { color: var(--text-2); }
 .legal a:not(.btn, .back-link) { color: var(--accent-text); text-underline-offset: .2em; }
+/* Missing fact on a legal page (build.py legal_field); the build refuses to go live while one is left */
+.legal mark.legal-gap { background: #ffe066; color: #0d0d0d; padding: 0 .25em; }
+/* Art. 21 GDPR right to object: shown separately from the other information */
+.legal .legal-box { margin-top: 2.25rem; padding: 0 1.25rem 1rem; border: 2px solid var(--accent); background: var(--surface); }
+.legal .legal-box h2 { margin-top: 1rem; }
+.legal .legal-box p { color: var(--text); }
 
 /* ---------- Sub-page head: dark matchday band (schedule, contact) ---------- */
 .page-head { position: relative; overflow: hidden; background: var(--bg); color: var(--text-2); padding-block: 1.75rem calc(1.5rem + var(--cut)); clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--cut)), 0 100%); }

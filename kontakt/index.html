@@ -28,7 +28,6 @@
     <meta name="twitter:description" content="Anfahrt, Öffnungszeiten und Kontakt der C&#x27;est la Vie Café &amp; Sportsbar in Frankfurt-Niederrad, ca. 1,7 km vom Deutsche Bank Park. FAQ und Orte in der Nähe.">
     <meta name="twitter:image" content="https://cestlavie-frankfurt.de/assets/img/og-image.jpg">
     <meta name="twitter:image:alt" content="C&#x27;est la Vie Café &amp; Sportsbar – Frankfurt-Niederrad">
-    <meta name="robots" content="noindex">
     <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)">
     <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: light)">
     <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
@@ -45,9 +44,10 @@
         "@id": "https://cestlavie-frankfurt.de/#bar",
         "name": "C'est la Vie Café & Sportsbar",
         "url": "https://cestlavie-frankfurt.de/",
-        "description": "Sportsbar in Frankfurt-Niederrad, ca. 1,7 km vom Deutsche Bank Park: Bundesliga live auf 2 Bildschirmen, Bier vom Fass, du wählst die Musik.",
+        "description": "Sportsbar in Frankfurt-Niederrad, ca. 1,7 km vom Deutsche Bank Park: Live-Sport auf DAZN auf 2 Bildschirmen, Bier vom Fass, du wählst die Musik.",
         "image": "https://cestlavie-frankfurt.de/assets/img/og-image.jpg",
         "telephone": "+491744800000",
+        "email": "petrillo1@web.de",
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "Schwarzwaldstraße 79",
@@ -61,6 +61,22 @@
             "latitude": 50.0839625,
             "longitude": 8.649857
         },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [
+                    "Sunday",
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday",
+                    "Saturday"
+                ],
+                "opens": "13:00",
+                "closes": "02:00"
+            }
+        ],
         "priceRange": "€",
         "acceptsReservations": true,
         "amenityFeature": [
@@ -120,6 +136,14 @@
                 "acceptedAnswer": {
                     "@type": "Answer",
                     "text": "Die C'est la Vie Café & Sportsbar in Frankfurt-Niederrad: Schwarzwaldstraße 79, 60528 Frankfurt am Main."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Wann hat die Bar geöffnet?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Montag: 13:00–02:00; Dienstag: 13:00–02:00; Mittwoch: 13:00–02:00; Donnerstag: 13:00–02:00; Freitag: 13:00–02:00; Samstag: 13:00–02:00; Sonntag: 13:00–02:00."
                 }
             },
             {
@@ -199,13 +223,13 @@
                     <div>
                         <p class="status" id="status" data-status aria-live="polite"></p>
                         <table class="hours"><tbody id="hours">
-                            <tr data-d="1"><th scope="row">Montag</th><td>11:00 – 03:00</td></tr>
-                            <tr data-d="2"><th scope="row">Dienstag</th><td>11:00 – 03:00</td></tr>
-                            <tr data-d="3"><th scope="row">Mittwoch</th><td>11:00 – 03:00</td></tr>
-                            <tr data-d="4"><th scope="row">Donnerstag</th><td>11:00 – 03:00</td></tr>
-                            <tr data-d="5"><th scope="row">Freitag</th><td>11:00 – 03:00</td></tr>
-                            <tr data-d="6"><th scope="row">Samstag</th><td>11:00 – 03:00</td></tr>
-                            <tr data-d="0"><th scope="row">Sonntag</th><td>11:00 – 03:00</td></tr>
+                            <tr data-d="1"><th scope="row">Montag</th><td>13:00 – 02:00</td></tr>
+                            <tr data-d="2"><th scope="row">Dienstag</th><td>13:00 – 02:00</td></tr>
+                            <tr data-d="3"><th scope="row">Mittwoch</th><td>13:00 – 02:00</td></tr>
+                            <tr data-d="4"><th scope="row">Donnerstag</th><td>13:00 – 02:00</td></tr>
+                            <tr data-d="5"><th scope="row">Freitag</th><td>13:00 – 02:00</td></tr>
+                            <tr data-d="6"><th scope="row">Samstag</th><td>13:00 – 02:00</td></tr>
+                            <tr data-d="0"><th scope="row">Sonntag</th><td>13:00 – 02:00</td></tr>
                         </tbody></table>
                         <address>
                             <strong>C'est la Vie Café &amp; Sportsbar</strong><br>
@@ -236,6 +260,7 @@
                     <div class="faq-item reveal"><h3>Kann man für große Spiele reservieren?</h3><p>Ja, Reservierungen sind möglich. Per Telefon.</p></div>
                     <div class="faq-item reveal"><h3>Gibt es eine Sportsbar in der Nähe vom Deutsche Bank Park?</h3><p>Ja. Unsere Sportsbar in Frankfurt-Niederrad liegt nicht weit vom Deutsche Bank Park: ca. 2 km, etwa 25–30 Minuten zu Fuß. Mit dem ÖPNV: Haltestelle DFB-Campus (Tram 21, Bus 61), Triftstraße (Tram 12 und 19) und Schwarzwaldstraße (Tram 15).</p><p class="more-link faq-more"><a href="#local">Alle Orte in der Nähe<span aria-hidden="true">&nbsp;→</span></a></p></div>
                     <div class="faq-item reveal"><h3>Wo ist die C'est la Vie Café &amp; Sportsbar?</h3><p>Die C'est la Vie Café &amp; Sportsbar in Frankfurt-Niederrad: Schwarzwaldstraße 79, 60528 Frankfurt am Main.</p></div>
+                    <div class="faq-item reveal"><h3>Wann hat die Bar geöffnet?</h3><p>Montag: 13:00–02:00; Dienstag: 13:00–02:00; Mittwoch: 13:00–02:00; Donnerstag: 13:00–02:00; Freitag: 13:00–02:00; Samstag: 13:00–02:00; Sonntag: 13:00–02:00.</p></div>
                     <div class="faq-item reveal"><h3>Wie viele Plätze und Bildschirme gibt es?</h3><p>30 Sitzplätze, 2 Bildschirme.</p></div>
                     <div class="faq-item reveal"><h3>Welche Biersorten gibt es?</h3><p>Bier: Heineken Extra Cold, Beck's Pils, Beck's Gold, Binding Römer Pils, Krombacher Weizen, Corona Extra, Desperados und Heineken 0.0. Größen und Preise stehen in der Getränkekarte.</p><p class="more-link faq-more"><a href="../#drinks">Zur Getränkekarte<span aria-hidden="true">&nbsp;→</span></a></p></div>
                     <div class="faq-item reveal"><h3>Kann ich mir die Musik aussuchen?</h3><p>Ja, bei uns bestimmen die Gäste, welche Musik läuft. So geht's: Wünsche einfach an der Theke sagen.</p></div>
@@ -249,6 +274,7 @@
                 <div class="grid grid-3">
                     <a class="card contact-card reveal" href="tel:+491744800000"><h3>Telefon</h3><p>+491744800000</p></a>
                     <a class="card contact-card reveal" href="https://wa.me/491744800000" target="_blank" rel="noopener"><h3>WhatsApp</h3><p>Schreib uns eine Nachricht</p></a>
+                    <a class="card contact-card reveal" href="mailto:petrillo1@web.de"><h3>E-Mail</h3><p>petrillo1@web.de</p></a>
                 </div>
             </div>
         </section>
@@ -263,7 +289,7 @@
             <p><a href="../kontakt/">Besuch &amp; Kontakt</a> · <a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></p>
         </div>
     </footer>
-    <script type="application/json" id="ui-data">{"strings":{"themeLight":"Helles Design aktivieren","themeDark":"Dunkles Design aktivieren","menuOpen":"Menü öffnen","menuClose":"Menü schließen","open":"Jetzt geöffnet","closed":"Gerade geschlossen","until":"bis","lbClose":"Schließen","lbPrev":"Zurück","lbNext":"Weiter","mapTitle":"OpenStreetMap-Karte","tickerPause":"Laufband anhalten","tickerPlay":"Laufband starten"},"hours":[[11.0,27.0],[11.0,27.0],[11.0,27.0],[11.0,27.0],[11.0,27.0],[11.0,27.0],[11.0,27.0]],"mapUrl":"https://www.openstreetmap.org/export/embed.html?bbox=8.627857%2C50.0724625%2C8.671857000000001%2C50.0954625&layer=mapnik&marker=50.0839625%2C8.649857"}</script>
+    <script type="application/json" id="ui-data">{"strings":{"themeLight":"Helles Design aktivieren","themeDark":"Dunkles Design aktivieren","menuOpen":"Menü öffnen","menuClose":"Menü schließen","open":"Jetzt geöffnet","closed":"Gerade geschlossen","until":"bis","lbClose":"Schließen","lbPrev":"Zurück","lbNext":"Weiter","mapTitle":"OpenStreetMap-Karte","tickerPause":"Laufband anhalten","tickerPlay":"Laufband starten"},"hours":[[13.0,26.0],[13.0,26.0],[13.0,26.0],[13.0,26.0],[13.0,26.0],[13.0,26.0],[13.0,26.0]],"mapUrl":"https://www.openstreetmap.org/export/embed.html?bbox=8.627857%2C50.0724625%2C8.671857000000001%2C50.0954625&layer=mapnik&marker=50.0839625%2C8.649857"}</script>
     <script src="../js/main.js"></script>
 </body>
 </html>

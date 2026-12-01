@@ -1,7 +1,7 @@
 {
   "de": {
     "title": "C'est la Vie Café & Sportsbar | Frankfurt-Niederrad",
-    "description": "Sportsbar in Frankfurt-Niederrad{near}: Bundesliga live{screens}, Bier vom Fass, du wählst die Musik.",
+    "description": "Sportsbar in Frankfurt-Niederrad{near}: Live-Sport auf DAZN{screens}, Bier vom Fass, du wählst die Musik.",
     "descNear": ", {dist} vom {stadium}",
     "ogDescription": "Live-Sport, kühle Drinks, gute Leute in Frankfurt-Niederrad.",
     "skip": "Zum Inhalt springen",
@@ -28,15 +28,15 @@
     "btnLive": "Heute live",
     "btnRoute": "Anfahrt",
     "aboutTitle": "Über uns",
-    "aboutP1": "Im Herzen von Frankfurt-Niederrad treffen sich bei uns Fans, Nachbarn und Freunde. Ob Bundesliga, Champions League oder ein entspannter Abend nach der Arbeit – bei uns ist immer was los.",
+    "aboutP1": "Im Herzen von Frankfurt-Niederrad treffen sich bei uns Fans, Nachbarn und Freunde. Ob Live-Sport auf DAZN oder ein entspannter Abend nach der Arbeit – bei uns ist immer was los.",
     "aboutP2": "Große Screens, ordentlicher Sound und ein Team, das weiß, wie man ein gutes Getränk einschenkt. Willkommen in der C'est la Vie Café & Sportsbar.",
     "aboutAlt": "Das Team der C'est la Vie Café & Sportsbar hinter der Theke",
     "sportTitle": "Live Sport",
-    "sportLead": "Kein Spiel verpassen – wir zeigen den Sport, den ihr sehen wollt.",
-    "sport1": "Jeder Spieltag live, mit Konferenz am Samstag.",
+    "sportLead": "Live-Sport mit DAZN und mehr.",
+    "sport1": "Samstagskonferenz und Sonntagsspiele live auf DAZN.",
     "sport2Title": "Fußball",
-    "sport2": "Fußball live – Tore, Spannung und gute Stimmung.",
-    "sport3": "Europas beste Teams an den Abenden unter der Woche.",
+    "sport2": "Fußball live auf DAZN – Tore, Spannung und gute Stimmung.",
+    "sport3": "Ausgewählte Spiele von Europas besten Teams, live auf DAZN.",
     "sport4Title": "Weitere Highlights",
     "sport4": "Basketball, Länderspiele und große Turniere.",
     "sport5Title": "Screens & Sound",
@@ -79,24 +79,96 @@
       "Samstag"
     ],
     "legalTitle": "Impressum",
+    "legalLangNote": "",
     "l1h": "Angaben gemäß § 5 DDG",
     "l2h": "Kontakt",
     "l2phone": "Telefon",
     "l2mail": "E-Mail",
-    "l3h": "Registereintrag & USt-IdNr.",
+    "l3h": "Register und Identifikationsnummern",
     "l3reg": "Handelsregister",
     "l3vat": "USt-IdNr.",
+    "l3wid": "Wirtschafts-Identifikationsnummer",
+    "gapPrefix": "wird ergänzt",
+    "gapOwner": "Vor- und Nachname des Inhabers",
+    "gapEmail": "E-Mail-Adresse",
+    "gapRegister": "Registergericht und Registernummer; Zeile entfällt, wenn es keinen Eintrag gibt",
+    "gapVat": "USt-IdNr.; Zeile entfällt, wenn keine vergeben ist",
+    "gapWid": "W-IdNr.; Zeile entfällt, wenn keine vergeben ist",
+    "gapLocation": "Land, in dem der Server steht",
+    "gapLogs": "ob der Server Zugriffe protokolliert, welche Daten, und nach wie vielen Tagen die Protokolle gelöscht werden",
     "pTitle": "Datenschutzerklärung",
-    "p1h": "1. Verantwortlicher",
-    "p2h": "2. Hosting & Server-Logfiles",
-    "p2p": "Beim Besuch dieser Seite kann der Hosting-Anbieter technische Daten (IP-Adresse, Zeitpunkt, Browser) in Server-Logfiles verarbeiten.",
-    "p2provider": "Hosting-Anbieter:",
-    "p3h": "3. OpenStreetMap",
-    "p3p": "Die Karte wird erst nach Klick auf „Karte laden“ geladen. Dabei wird deine IP-Adresse an OpenStreetMap (OpenStreetMap Foundation) übertragen.",
-    "p4h": "4. Cookies & lokaler Speicher",
-    "p4p": "Diese Seite setzt keine Cookies. Deine Design-Auswahl (hell/dunkel) wird nur lokal in deinem Browser gespeichert.",
-    "p5h": "5. Deine Rechte",
-    "p5p": "Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch sowie auf Beschwerde bei einer Aufsichtsbehörde.",
+    "privacy_sections": [
+      {
+        "h": "1. Verantwortlicher",
+        "p": [
+          "Verantwortlich für die Datenverarbeitung auf dieser Website ist:",
+          "{controller}"
+        ]
+      },
+      {
+        "h": "2. Das Wichtigste in Kürze",
+        "p": [
+          "Diese Website ist ein reines Informationsangebot. Es gibt keine Benutzerkonten, keine Formulare, keine Cookies, keine Analyse- oder Tracking-Werkzeuge und keine Werbung. Schriften, Bilder und Skripte kommen von unserem eigenen Server. Inhalte anderer Anbieter werden nur geladen, wenn du das selbst auslöst (Karte, Links zu anderen Websites).",
+          "Auf dein Widerspruchsrecht weisen wir in Abschnitt 10 besonders hin."
+        ]
+      },
+      {
+        "h": "3. Hosting und Aufruf der Website",
+        "p": [
+          "Die Website liegt auf einem Server der {hoster} (Hosting-Anbieter). Serverstandort: {location}.",
+          "Wenn du die Website aufrufst, sendet dein Browser automatisch technische Daten an den Server: deine IP-Adresse, Datum und Uhrzeit, die aufgerufene Adresse, die zuvor besuchte Seite (soweit dein Browser sie überträgt) sowie Angaben zu Browser und Betriebssystem. Diese Daten sind nötig, um dir die Seiten auszuliefern und den Server sicher zu betreiben. Empfänger ist der Hosting-Anbieter. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse ist eine funktionierende und sichere Website.",
+          "Server-Protokolle (Logfiles): {logs}"
+        ]
+      },
+      {
+        "h": "4. Karte (OpenStreetMap)",
+        "p": [
+          "Auf der Kontaktseite kannst du eine Karte von OpenStreetMap einblenden. Sie wird erst geladen, wenn du auf „Karte laden“ klickst. Dann ruft dein Browser die Karte direkt bei der OpenStreetMap Foundation (St John’s Innovation Centre, Cowley Road, Cambridge, CB4 0WS, Vereinigtes Königreich) ab. Dabei werden deine IP-Adresse, Angaben zu Browser und Gerät sowie der angezeigte Kartenausschnitt übertragen. Die Adresse unserer Seite wird dabei nicht als Herkunftsseite (Referrer) mitgesendet.",
+          "Für das Vereinigte Königreich gibt es einen Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO). Für die Auslieferung der Kartenbilder nutzt die OpenStreetMap Foundation nach eigenen Angaben einen Dienstleister (Content-Delivery-Netzwerk), der Anfragen weltweit verteilt; dabei können Daten auch außerhalb der EU und des Vereinigten Königreichs verarbeitet werden.",
+          "Rechtsgrundlage ist deine Einwilligung, die du mit dem Klick erteilst (Art. 6 Abs. 1 lit. a DSGVO; soweit dabei Informationen auf deinem Gerät gespeichert oder ausgelesen werden, auch § 25 Abs. 1 TDDDG). Sie gilt nur für den aktuellen Seitenaufruf: Beim nächsten Besuch wird die Karte nicht automatisch geladen. Du kannst sie jederzeit mit Wirkung für die Zukunft widerrufen, indem du die Seite neu lädst oder schließt. Für die weitere Verarbeitung ist die OpenStreetMap Foundation verantwortlich: osmfoundation.org/wiki/Privacy_Policy"
+        ]
+      },
+      {
+        "h": "5. Speicherung in deinem Browser (keine Cookies)",
+        "p": [
+          "Diese Website setzt keine Cookies. Nur wenn du mit dem Knopf „Design wechseln“ zwischen hellem und dunklem Design wechselst, speichert dein Browser deine Wahl („light“ oder „dark“) im lokalen Speicher (localStorage) unter dem Namen „theme“, damit sie beim nächsten Aufruf erhalten bleibt. Dieser Wert wird weder an uns noch an andere übertragen. Du kannst ihn jederzeit in den Einstellungen deines Browsers löschen. Rechtsgrundlage ist § 25 Abs. 2 Nr. 2 TDDDG: Die Speicherung ist unbedingt erforderlich, um die von dir ausdrücklich gewünschte Funktion bereitzustellen."
+        ]
+      },
+      {
+        "h": "6. Kontakt per Telefon, WhatsApp oder E-Mail",
+        "p": [
+          "Wenn du uns anrufst oder schreibst, zum Beispiel für eine Reservierung, verarbeiten wir die Angaben, die du uns dabei mitteilst (etwa Name, Telefonnummer, Nachricht und Zeitpunkt), um deine Anfrage zu beantworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um eine Reservierung oder einen anderen Vertrag geht, sonst Art. 6 Abs. 1 lit. f DSGVO (unser berechtigtes Interesse, Anfragen zu beantworten). Wir löschen die Angaben, sobald sie dafür nicht mehr nötig sind, es sei denn, gesetzliche Aufbewahrungspflichten stehen dem entgegen.",
+          "Der WhatsApp-Link öffnet WhatsApp, einen Dienst der WhatsApp Ireland Limited (Irland). Wenn du uns über WhatsApp schreibst, verarbeitet auch WhatsApp deine Daten, nach eigenen Angaben auch in den USA und anderen Ländern außerhalb der EU. Wenn du das nicht möchtest, ruf uns bitte an oder schreib uns eine E-Mail."
+        ]
+      },
+      {
+        "h": "7. Links zu anderen Websites",
+        "p": [
+          "Die Schaltflächen „Route planen“ und „Route“ öffnen Google Maps (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Das gilt entsprechend für alle Links zu anderen Websites, zum Beispiel WhatsApp: Erst wenn du einen solchen Link anklickst, verbindet sich dein Browser mit dem jeweiligen Anbieter, und es gelten dessen Datenschutzbestimmungen. Vorher wird von diesen Anbietern nichts geladen."
+        ]
+      },
+      {
+        "h": "8. Weitere Hinweise",
+        "p": [
+          "Wir geben deine Daten nur an die oben genannten Empfänger weiter und verkaufen keine Daten. Es findet keine automatisierte Entscheidungsfindung einschließlich Profiling statt. Du bist nicht verpflichtet, uns Daten bereitzustellen; ohne die technischen Verbindungsdaten (Abschnitt 3) kann die Website aber nicht angezeigt werden."
+        ]
+      },
+      {
+        "h": "9. Deine Rechte",
+        "p": [
+          "Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18) und Datenübertragbarkeit (Art. 20). Eine Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3); die bis dahin erfolgte Verarbeitung bleibt rechtmäßig. Wende dich dafür an die Kontaktdaten in Abschnitt 1.",
+          "Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO). Für uns zuständig ist: Der Hessische Beauftragte für Datenschutz und Informationsfreiheit, Wilhelmstraße 7, 65185 Wiesbaden, Telefon 0611 1408-0, datenschutz.hessen.de"
+        ]
+      },
+      {
+        "h": "10. Widerspruchsrecht (Art. 21 DSGVO)",
+        "box": true,
+        "p": [
+          "Soweit wir Daten auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO verarbeiten (Abschnitte 3 und 6), hast du das Recht, aus Gründen, die sich aus deiner besonderen Situation ergeben, jederzeit Widerspruch gegen diese Verarbeitung einzulegen. Wir verarbeiten die Daten dann nicht mehr, es sei denn, wir können zwingende schutzwürdige Gründe für die Verarbeitung nachweisen, die deine Interessen, Rechte und Freiheiten überwiegen, oder die Verarbeitung dient der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen. Den Widerspruch kannst du formlos an die Kontaktdaten in Abschnitt 1 richten."
+        ]
+      }
+    ],
+    "privacyAsOf": "Stand: Dezember 2026",
     "descScreens": " auf {n} Bildschirmen",
     "ogImageAlt": "C'est la Vie Café & Sportsbar – Frankfurt-Niederrad",
     "ogLocale": "de_DE",
@@ -209,7 +281,7 @@
   },
   "en": {
     "title": "C'est la Vie Café & Sportsbar | Frankfurt-Niederrad",
-    "description": "Sports bar in Frankfurt-Niederrad{near}: Bundesliga live{screens}, beer on tap, and you pick the music.",
+    "description": "Sports bar in Frankfurt-Niederrad{near}: live sport on DAZN{screens}, beer on tap, and you pick the music.",
     "descNear": ", {dist} from {stadium}",
     "ogDescription": "Live sport, cold drinks, good people in Frankfurt-Niederrad.",
     "skip": "Skip to content",
@@ -236,15 +308,15 @@
     "btnLive": "Live today",
     "btnRoute": "Find us",
     "aboutTitle": "About us",
-    "aboutP1": "In the heart of Frankfurt-Niederrad, fans, neighbours and friends meet at our place. Bundesliga, Champions League or a relaxed evening after work – there is always something going on.",
+    "aboutP1": "In the heart of Frankfurt-Niederrad, fans, neighbours and friends meet at our place. Live sport on DAZN or a relaxed evening after work – there is always something going on.",
     "aboutP2": "Big screens, proper sound and a team that knows how to pour a good drink. Welcome to C'est la Vie Café & Sportsbar.",
     "aboutAlt": "The C'est la Vie Café & Sportsbar team behind the bar",
     "sportTitle": "Live Sport",
-    "sportLead": "Never miss a match – we show the sport you want to see.",
-    "sport1": "Every matchday live, including the Saturday conference.",
+    "sportLead": "Live sport with DAZN and more.",
+    "sport1": "The Saturday conference and Sunday matches, live on DAZN.",
     "sport2Title": "Football",
-    "sport2": "Live football – goals, drama and a great atmosphere.",
-    "sport3": "Europe's best teams on midweek evenings.",
+    "sport2": "Live football on DAZN – goals, drama and a great atmosphere.",
+    "sport3": "Selected matches of Europe's best teams, live on DAZN.",
     "sport4Title": "More highlights",
     "sport4": "Basketball, internationals and major tournaments.",
     "sport5Title": "Screens & Sound",
@@ -287,24 +359,96 @@
       "Saturday"
     ],
     "legalTitle": "Legal notice",
+    "legalLangNote": "This is a translation for your convenience. Only the German version of this page is legally binding.",
     "l1h": "Information pursuant to § 5 DDG",
     "l2h": "Contact",
     "l2phone": "Phone",
     "l2mail": "Email",
-    "l3h": "Registration & VAT ID",
+    "l3h": "Register and identification numbers",
     "l3reg": "Trade register",
     "l3vat": "VAT ID",
+    "l3wid": "Business identification number (W-IdNr.)",
+    "gapPrefix": "to be added",
+    "gapOwner": "owner's first and last name",
+    "gapEmail": "email address",
+    "gapRegister": "register court and number; remove this line if there is no entry",
+    "gapVat": "VAT ID; remove this line if none has been issued",
+    "gapWid": "W-IdNr.; remove this line if none has been issued",
+    "gapLocation": "country where the server is located",
+    "gapLogs": "whether the server logs requests, which data, and after how many days the logs are deleted",
     "pTitle": "Privacy policy",
-    "p1h": "1. Controller",
-    "p2h": "2. Hosting & server logs",
-    "p2p": "When you visit this site, the hosting provider may process technical data (IP address, time, browser) in server log files.",
-    "p2provider": "Hosting provider:",
-    "p3h": "3. OpenStreetMap",
-    "p3p": "The map is only loaded after you click \"Load map\". Your IP address is then transferred to OpenStreetMap (OpenStreetMap Foundation).",
-    "p4h": "4. Cookies & local storage",
-    "p4p": "This site sets no cookies. Your theme choice (light/dark) is stored locally in your browser only.",
-    "p5h": "5. Your rights",
-    "p5p": "You have the right to access, rectification, erasure, restriction, data portability and objection, as well as to lodge a complaint with a supervisory authority.",
+    "privacy_sections": [
+      {
+        "h": "1. Controller",
+        "p": [
+          "The controller responsible for data processing on this website is:",
+          "{controller}"
+        ]
+      },
+      {
+        "h": "2. In brief",
+        "p": [
+          "This website only provides information. There are no user accounts, no forms, no cookies, no analytics or tracking tools and no advertising. Fonts, images and scripts come from our own server. Content from other providers is only loaded when you trigger it yourself (map, links to other websites).",
+          "Your right to object is highlighted in section 10."
+        ]
+      },
+      {
+        "h": "3. Hosting and visiting the website",
+        "p": [
+          "The website is hosted on a server of {hoster} (hosting provider). Server location: {location}.",
+          "When you visit the website, your browser automatically sends technical data to the server: your IP address, date and time, the address requested, the page you came from (if your browser sends it) and information about your browser and operating system. This data is needed to deliver the pages to you and to run the server securely. The recipient is the hosting provider. The legal basis is Art. 6(1)(f) GDPR; our legitimate interest is a working and secure website.",
+          "Server logs: {logs}"
+        ]
+      },
+      {
+        "h": "4. Map (OpenStreetMap)",
+        "p": [
+          "On the contact page you can show a map from OpenStreetMap. It is only loaded when you click “Load map”. Your browser then requests the map directly from the OpenStreetMap Foundation (St John’s Innovation Centre, Cowley Road, Cambridge, CB4 0WS, United Kingdom). Your IP address, information about your browser and device and the map area shown are transmitted. The address of our page is not sent as the referring page (referrer).",
+          "For the United Kingdom there is an adequacy decision of the European Commission (Art. 45 GDPR). According to the OpenStreetMap Foundation, it uses a service provider (content delivery network) that distributes requests worldwide to deliver the map images; data may therefore also be processed outside the EU and the United Kingdom.",
+          "The legal basis is your consent, given by the click (Art. 6(1)(a) GDPR; where information is stored on or read from your device, also § 25(1) TDDDG). It applies to the current page view only: the map is not loaded automatically on your next visit. You can withdraw it at any time with effect for the future by reloading or closing the page. The OpenStreetMap Foundation is responsible for any further processing: osmfoundation.org/wiki/Privacy_Policy"
+        ]
+      },
+      {
+        "h": "5. Storage in your browser (no cookies)",
+        "p": [
+          "This website sets no cookies. Only if you use the “Switch theme” button to change between the light and dark design does your browser store your choice (“light” or “dark”) in its local storage (localStorage) under the name “theme”, so that it is kept on your next visit. This value is not sent to us or anyone else. You can delete it at any time in your browser settings. The legal basis is § 25(2) no. 2 TDDDG: the storage is strictly necessary to provide the function you have expressly requested."
+        ]
+      },
+      {
+        "h": "6. Contact by phone, WhatsApp or email",
+        "p": [
+          "If you call or write to us, for example to book a table, we process the information you give us (such as name, phone number, message and time) to answer your request. The legal basis is Art. 6(1)(b) GDPR where it concerns a booking or another contract, otherwise Art. 6(1)(f) GDPR (our legitimate interest in answering requests). We delete the information as soon as it is no longer needed for this purpose, unless statutory retention obligations apply.",
+          "The WhatsApp link opens WhatsApp, a service of WhatsApp Ireland Limited (Ireland). If you write to us via WhatsApp, WhatsApp also processes your data, according to its own information also in the USA and other countries outside the EU. If you do not want this, please call us or send us an email."
+        ]
+      },
+      {
+        "h": "7. Links to other websites",
+        "p": [
+          "The “Plan route” and “Directions” buttons open Google Maps (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland). The same applies to all links to other websites, for example WhatsApp: only when you click such a link does your browser connect to that provider, and its privacy policy applies. Nothing is loaded from these providers before that."
+        ]
+      },
+      {
+        "h": "8. Further information",
+        "p": [
+          "We only pass your data on to the recipients named above and do not sell any data. There is no automated decision-making, including profiling. You are not obliged to provide us with any data; without the technical connection data (section 3), however, the website cannot be displayed."
+        ]
+      },
+      {
+        "h": "9. Your rights",
+        "p": [
+          "You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18) and data portability (Art. 20). You can withdraw consent at any time with effect for the future (Art. 7(3)); processing carried out before the withdrawal remains lawful. Please use the contact details in section 1.",
+          "You also have the right to lodge a complaint with a data protection supervisory authority (Art. 77 GDPR). The authority responsible for us is: Der Hessische Beauftragte für Datenschutz und Informationsfreiheit (Hessian Commissioner for Data Protection and Freedom of Information), Wilhelmstraße 7, 65185 Wiesbaden, Germany, phone +49 611 1408-0, datenschutz.hessen.de"
+        ]
+      },
+      {
+        "h": "10. Right to object (Art. 21 GDPR)",
+        "box": true,
+        "p": [
+          "Where we process data on the basis of Art. 6(1)(f) GDPR (sections 3 and 6), you have the right to object to this processing at any time on grounds relating to your particular situation. We will then no longer process the data unless we can demonstrate compelling legitimate grounds for the processing which override your interests, rights and freedoms, or the processing serves the establishment, exercise or defence of legal claims. You can send your objection informally to the contact details in section 1."
+        ]
+      }
+    ],
+    "privacyAsOf": "Last updated: December 2026",
     "descScreens": " on {n} screens",
     "ogImageAlt": "C'est la Vie Café & Sportsbar – Frankfurt-Niederrad",
     "ogLocale": "en_GB",
@@ -417,7 +561,7 @@
   },
   "it": {
     "title": "C'est la Vie Café & Sportsbar | Francoforte-Niederrad",
-    "description": "Sports bar a Francoforte-Niederrad{near}: Bundesliga live{screens}, birra alla spina e musica a tua scelta.",
+    "description": "Sports bar a Francoforte-Niederrad{near}: sport in diretta su DAZN{screens}, birra alla spina e musica a tua scelta.",
     "descNear": ", a {dist} dal {stadium}",
     "ogDescription": "Sport in diretta, drink freschi e bella gente a Francoforte-Niederrad.",
     "skip": "Vai al contenuto",
@@ -444,15 +588,15 @@
     "btnLive": "Oggi in diretta",
     "btnRoute": "Come arrivare",
     "aboutTitle": "Chi siamo",
-    "aboutP1": "Nel cuore di Francoforte-Niederrad da noi si ritrovano tifosi, vicini di casa e amici. Bundesliga, Champions League o una serata tranquilla dopo il lavoro: da noi c'è sempre movimento.",
+    "aboutP1": "Nel cuore di Francoforte-Niederrad da noi si ritrovano tifosi, vicini di casa e amici. Sport in diretta su DAZN o una serata tranquilla dopo il lavoro: da noi c'è sempre movimento.",
     "aboutP2": "Schermi grandi, un audio come si deve e uno staff che sa servire un buon drink. Benvenuti al C'est la Vie Café & Sportsbar.",
     "aboutAlt": "Lo staff del C'est la Vie Café & Sportsbar dietro al bancone",
     "sportTitle": "Sport live",
-    "sportLead": "Non perdere nessuna partita: trasmettiamo lo sport che volete vedere.",
-    "sport1": "Ogni giornata in diretta, con la diretta gol del sabato.",
+    "sportLead": "Sport in diretta con DAZN e non solo.",
+    "sport1": "La diretta gol del sabato e le partite della domenica su DAZN.",
     "sport2Title": "Calcio",
-    "sport2": "Calcio in diretta: gol, emozioni e bella atmosfera.",
-    "sport3": "Le migliori squadre d'Europa nelle serate infrasettimanali.",
+    "sport2": "Calcio in diretta su DAZN: gol, emozioni e bella atmosfera.",
+    "sport3": "Partite selezionate delle migliori squadre d'Europa, in diretta su DAZN.",
     "sport4Title": "Altri grandi eventi",
     "sport4": "Basket, partite delle nazionali e grandi tornei.",
     "sport5Title": "Schermi & audio",
@@ -495,24 +639,96 @@
       "Sabato"
     ],
     "legalTitle": "Note legali",
+    "legalLangNote": "Questa è una traduzione di cortesia. Solo la versione tedesca di questa pagina è giuridicamente vincolante.",
     "l1h": "Informazioni ai sensi del § 5 DDG",
     "l2h": "Contatti",
     "l2phone": "Telefono",
     "l2mail": "E-mail",
-    "l3h": "Registro delle imprese e partita IVA",
+    "l3h": "Registro e numeri di identificazione",
     "l3reg": "Registro delle imprese",
-    "l3vat": "Partita IVA",
+    "l3vat": "Partita IVA (USt-IdNr.)",
+    "l3wid": "Numero di identificazione economica (W-IdNr.)",
+    "gapPrefix": "da completare",
+    "gapOwner": "nome e cognome del titolare",
+    "gapEmail": "indirizzo e-mail",
+    "gapRegister": "tribunale del registro e numero; eliminare la riga se non c'è iscrizione",
+    "gapVat": "partita IVA; eliminare la riga se non è stata assegnata",
+    "gapWid": "W-IdNr.; eliminare la riga se non è stato assegnato",
+    "gapLocation": "paese in cui si trova il server",
+    "gapLogs": "se il server registra gli accessi, quali dati, e dopo quanti giorni i registri vengono cancellati",
     "pTitle": "Informativa sulla privacy",
-    "p1h": "1. Titolare del trattamento",
-    "p2h": "2. Hosting e log del server",
-    "p2p": "Quando visiti questo sito, il fornitore di hosting può trattare dati tecnici (indirizzo IP, data e ora, browser) nei file di log del server.",
-    "p2provider": "Fornitore di hosting:",
-    "p3h": "3. OpenStreetMap",
-    "p3p": "La mappa viene caricata solo dopo un clic su «Carica la mappa». In quel momento il tuo indirizzo IP viene trasmesso a OpenStreetMap (OpenStreetMap Foundation).",
-    "p4h": "4. Cookie e memoria locale",
-    "p4p": "Questo sito non usa cookie. La tua scelta del tema (chiaro/scuro) viene salvata solo localmente nel tuo browser.",
-    "p5h": "5. I tuoi diritti",
-    "p5p": "Hai diritto di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità dei dati e opposizione, oltre al diritto di proporre reclamo a un'autorità di controllo.",
+    "privacy_sections": [
+      {
+        "h": "1. Titolare del trattamento",
+        "p": [
+          "Il titolare del trattamento dei dati su questo sito è:",
+          "{controller}"
+        ]
+      },
+      {
+        "h": "2. In breve",
+        "p": [
+          "Questo sito offre solo informazioni. Non ci sono account utente, moduli, cookie, strumenti di analisi o tracciamento né pubblicità. Caratteri, immagini e script provengono dal nostro server. I contenuti di altri fornitori vengono caricati solo se sei tu a richiederlo (mappa, link ad altri siti).",
+          "Il tuo diritto di opposizione è evidenziato nella sezione 10."
+        ]
+      },
+      {
+        "h": "3. Hosting e visita del sito",
+        "p": [
+          "Il sito si trova su un server di {hoster} (fornitore di hosting). Ubicazione del server: {location}.",
+          "Quando visiti il sito, il tuo browser invia automaticamente dati tecnici al server: il tuo indirizzo IP, data e ora, l'indirizzo richiesto, la pagina di provenienza (se il browser la trasmette) e informazioni su browser e sistema operativo. Questi dati servono per mostrarti le pagine e per gestire il server in modo sicuro. Il destinatario è il fornitore di hosting. La base giuridica è l'art. 6, par. 1, lett. f GDPR; il nostro legittimo interesse è un sito funzionante e sicuro.",
+          "Registri del server (log): {logs}"
+        ]
+      },
+      {
+        "h": "4. Mappa (OpenStreetMap)",
+        "p": [
+          "Nella pagina dei contatti puoi visualizzare una mappa di OpenStreetMap. Viene caricata solo dopo un clic su «Carica la mappa». A quel punto il tuo browser richiede la mappa direttamente alla OpenStreetMap Foundation (St John’s Innovation Centre, Cowley Road, Cambridge, CB4 0WS, Regno Unito). Vengono trasmessi il tuo indirizzo IP, informazioni su browser e dispositivo e la zona della mappa mostrata. L'indirizzo della nostra pagina non viene inviato come pagina di provenienza (referrer).",
+          "Per il Regno Unito esiste una decisione di adeguatezza della Commissione europea (art. 45 GDPR). Secondo la OpenStreetMap Foundation, per fornire le immagini della mappa viene usato un fornitore di servizi (rete di distribuzione dei contenuti) che smista le richieste in tutto il mondo; i dati possono quindi essere trattati anche al di fuori dell'UE e del Regno Unito.",
+          "La base giuridica è il tuo consenso, dato con il clic (art. 6, par. 1, lett. a GDPR; se vengono memorizzate o lette informazioni sul tuo dispositivo, anche il § 25, comma 1 TDDDG). Vale solo per la visualizzazione attuale della pagina: alla visita successiva la mappa non viene caricata automaticamente. Puoi revocarlo in qualsiasi momento con effetto per il futuro ricaricando o chiudendo la pagina. Per ogni ulteriore trattamento è responsabile la OpenStreetMap Foundation: osmfoundation.org/wiki/Privacy_Policy"
+        ]
+      },
+      {
+        "h": "5. Memorizzazione nel browser (nessun cookie)",
+        "p": [
+          "Questo sito non usa cookie. Solo se usi il pulsante «Cambia tema» per passare dal tema chiaro a quello scuro, il tuo browser salva la tua scelta («light» o «dark») nella memoria locale (localStorage) con il nome «theme», così da mantenerla alla visita successiva. Questo valore non viene trasmesso né a noi né ad altri. Puoi cancellarlo in qualsiasi momento dalle impostazioni del browser. La base giuridica è il § 25, comma 2, n. 2 TDDDG: la memorizzazione è strettamente necessaria per fornire la funzione che hai espressamente richiesto."
+        ]
+      },
+      {
+        "h": "6. Contatto per telefono, WhatsApp o e-mail",
+        "p": [
+          "Se ci chiami o ci scrivi, ad esempio per prenotare, trattiamo i dati che ci comunichi (come nome, numero di telefono, messaggio e orario) per rispondere alla tua richiesta. La base giuridica è l'art. 6, par. 1, lett. b GDPR se si tratta di una prenotazione o di un altro contratto, altrimenti l'art. 6, par. 1, lett. f GDPR (il nostro legittimo interesse a rispondere alle richieste). Cancelliamo i dati non appena non sono più necessari a questo scopo, salvo obblighi di conservazione previsti dalla legge.",
+          "Il link WhatsApp apre WhatsApp, un servizio di WhatsApp Ireland Limited (Irlanda). Se ci scrivi tramite WhatsApp, anche WhatsApp tratta i tuoi dati, secondo quanto dichiara anche negli Stati Uniti e in altri paesi al di fuori dell'UE. Se non lo desideri, chiamaci o scrivici un'e-mail."
+        ]
+      },
+      {
+        "h": "7. Link ad altri siti",
+        "p": [
+          "I pulsanti «Calcola il percorso» e «Percorso» aprono Google Maps (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlanda). Lo stesso vale per tutti i link ad altri siti, ad esempio WhatsApp: solo quando clicchi su un link di questo tipo il tuo browser si collega al relativo fornitore, e si applica la sua informativa sulla privacy. Prima di allora non viene caricato nulla da questi fornitori."
+        ]
+      },
+      {
+        "h": "8. Altre informazioni",
+        "p": [
+          "Trasmettiamo i tuoi dati solo ai destinatari indicati sopra e non vendiamo dati. Non avviene alcun processo decisionale automatizzato, compresa la profilazione. Non sei obbligato a fornirci dati; senza i dati tecnici di connessione (sezione 3), però, il sito non può essere visualizzato."
+        ]
+      },
+      {
+        "h": "9. I tuoi diritti",
+        "p": [
+          "Hai diritto di accesso (art. 15 GDPR), rettifica (art. 16), cancellazione (art. 17), limitazione del trattamento (art. 18) e portabilità dei dati (art. 20). Puoi revocare il consenso in qualsiasi momento con effetto per il futuro (art. 7, par. 3); il trattamento effettuato prima della revoca resta lecito. Per farlo usa i contatti indicati nella sezione 1.",
+          "Hai inoltre il diritto di proporre reclamo a un'autorità di controllo per la protezione dei dati (art. 77 GDPR). L'autorità competente per noi è: Der Hessische Beauftragte für Datenschutz und Informationsfreiheit (Garante per la protezione dei dati dell'Assia), Wilhelmstraße 7, 65185 Wiesbaden, Germania, telefono +49 611 1408-0, datenschutz.hessen.de"
+        ]
+      },
+      {
+        "h": "10. Diritto di opposizione (art. 21 GDPR)",
+        "box": true,
+        "p": [
+          "Se trattiamo dati sulla base dell'art. 6, par. 1, lett. f GDPR (sezioni 3 e 6), hai il diritto di opporti in qualsiasi momento a tale trattamento per motivi connessi alla tua situazione particolare. In tal caso non tratteremo più i dati, salvo che dimostriamo l'esistenza di motivi legittimi cogenti per il trattamento che prevalgono sui tuoi interessi, diritti e libertà, oppure che il trattamento serva per l'accertamento, l'esercizio o la difesa di un diritto in sede giudiziaria. Puoi inviare l'opposizione senza formalità ai contatti indicati nella sezione 1."
+        ]
+      }
+    ],
+    "privacyAsOf": "Aggiornamento: dicembre 2026",
     "descScreens": " su {n} schermi",
     "ogImageAlt": "C'est la Vie Café & Sportsbar – Francoforte-Niederrad",
     "ogLocale": "it_IT",

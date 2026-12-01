@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parent
 SITE_URL = "https://cestlavie-frankfurt.de"  # the ONE place to set the domain (no trailing slash)
 # True while the site is unfinished: every page asks search engines not to index it. Set to False at launch
 # (the legal pages stay noindex). robots.txt must keep allowing crawlers, or they never see the noindex.
-NOINDEX = True
+NOINDEX = False
 LANGS = ["de", "en", "it"]
 DEFAULT_LANG = "de"  # served at the root, also the hreflang x-default
 # Native language names for the language menu (always shown in their own language, never translated)
@@ -1226,31 +1226,58 @@ def render_home(lang, hrefs=None):
 '''
 
 
+LEGAL_GAPS = []  # site.json paths shown as a placeholder on the legal pages (the build fails on them once NOINDEX is False)
+
+
+def legal_field(lang, path, gap_key):
+    """A fact for the legal pages only (escaped HTML): the value from site.json, None when it is false
+    (does not exist, line left out), else a visible '[wird ergänzt: …]' placeholder. Other pages and the
+    JSON-LD keep leaving missing values out."""
+    v = get(path)
+    if v is False:
+        return None
+    if v is None:
+        if path not in LEGAL_GAPS:
+            LEGAL_GAPS.append(path)
+        t = I18N[lang]
+        return f'<mark class="legal-gap">[{esc(t["gapPrefix"])}: {esc(t[gap_key])}]</mark>'
+    return esc(loc(v, lang))
+
+
 def legal_lines(lang):
-    """(imprint_html, privacy_html) body sections built only from confirmed data."""
+    """(imprint_html, privacy_html) body sections. Texts: data/i18n.json; facts: data/site.json."""
     t = I18N[lang]
-    owner = get("legal.owner_name")
-    name_addr = ", ".join(p for p in [SITE["name"], owner, get("address.street"),
-                                      f'{get("address.postal_code", "")} {get("address.locality", "")}'.strip()] if p)
-    phone, mail = get("contact.phone"), get("contact.email")
-    reg, vat = get("legal.trade_register"), get("legal.vat_id")
-    imp = [f'<h2>{esc(t["l1h"])}</h2>\n        <p>{esc(name_addr)}</p>']
-    contact = [f'{t["l2phone"]}: {phone}' if phone else "", f'{t["l2mail"]}: {mail}' if mail else ""]
-    contact = [c for c in contact if c]
-    if contact:
-        imp.append(f'<h2>{esc(t["l2h"])}</h2>\n        <p>{esc(" · ".join(contact))}</p>')
-    regs = [f'{t["l3reg"]}: {reg}' if reg else "", f'{t["l3vat"]}: {vat}' if vat else ""]
-    regs = [x for x in regs if x]
+    br = "<br>\n            "
+    owner = legal_field(lang, "legal.owner_name", "gapOwner")
+    city = f'{get("address.postal_code", "")} {get("address.locality", "")}'.strip()
+    address = br.join(x for x in [owner, esc(SITE["name"]), esc(get("address.street") or ""), esc(city)] if x)
+    phone, mail = get("contact.phone"), legal_field(lang, "contact.email", "gapEmail")
+    contact = br.join(([f'{esc(t["l2phone"])}: {esc(phone)}'] if phone else [])
+                      + ([f'{esc(t["l2mail"])}: {mail}'] if mail else []))
+    note = f'<p>{esc(t["legalLangNote"])}</p>\n        ' if t["legalLangNote"] else ""
+    imp = [f'{note}<h2>{esc(t["l1h"])}</h2>\n        <p>{address}</p>',
+           f'<h2>{esc(t["l2h"])}</h2>\n        <p>{contact}</p>']
+    regs = [(t[label], legal_field(lang, path, gap)) for label, path, gap in (
+        ("l3reg", "legal.trade_register", "gapRegister"), ("l3vat", "legal.vat_id", "gapVat"),
+        ("l3wid", "legal.economic_id", "gapWid"))]
+    regs = [f"{esc(label)}: {v}" for label, v in regs if v is not None]
     if regs:
-        imp.append(f'<h2>{esc(t["l3h"])}</h2>\n        <p>{esc(" · ".join(regs))}</p>')
-    provider = get("legal.hosting_provider")
-    p2 = t["p2p"] + (f' {t["p2provider"]} {provider}' if provider else "")
-    controller = ", ".join(x for x in [name_addr, mail] if x)
-    priv = [
-        (t["p1h"], controller), (t["p2h"], p2), (t["p3h"], t["p3p"]),
-        (t["p4h"], t["p4p"]), (t["p5h"], t["p5p"]),
-    ]
-    return "\n        ".join(imp), "\n        ".join(f"<h2>{esc(h)}</h2>\n        <p>{esc(p)}</p>" for h, p in priv)
+        imp.append(f'<h2>{esc(t["l3h"])}</h2>\n        <p>{br.join(regs)}</p>')
+    hoster = ", ".join(esc(x) for x in (get("legal.hosting_provider"), get("legal.hosting_address")) if x)
+    fields = {  # {name} in the privacy texts -> escaped HTML
+        "controller": address + br + contact,
+        "hoster": hoster,
+        "location": legal_field(lang, "legal.server_location", "gapLocation"),
+        "logs": legal_field(lang, "legal.server_logs", "gapLogs"),
+    }
+    priv = []
+    for s in t["privacy_sections"]:
+        body = "\n        ".join(f"<p>{esc(p).format(**fields)}</p>" for p in s["p"])
+        sec = f'<h2>{esc(s["h"])}</h2>\n        {body}'
+        # Art. 21(4) GDPR: the right to object is shown clearly and separately from the other information
+        priv.append(f'<div class="legal-box">\n        {sec}\n        </div>' if s.get("box") else sec)
+    priv.append(f'<p>{esc(t["privacyAsOf"])}</p>')
+    return "\n        ".join(imp), note + "\n        ".join(priv)
 
 
 def render_legal(lang, kind, hrefs=None):
@@ -1615,6 +1642,12 @@ def main():
             write(pre + path + "index.html", render(lang, lang_hrefs(lang, path)))
     write("robots.txt", robots_txt())
     write("sitemap.xml", sitemap_xml())
+    if LEGAL_GAPS:
+        msg = ("Impressum/Datenschutz still show '[wird ergänzt: …]' placeholders for: " + ", ".join(LEGAL_GAPS)
+               + " (fill them in data/site.json, or set trade_register / vat_id / economic_id to false if they do not exist)")
+        if not NOINDEX:  # going live: never publish unfinished legal pages
+            raise SystemExit("ERROR: " + msg)
+        print("WARNING: " + msg, file=sys.stderr)
     if TODOS:
         print("\nTODO – missing data (left out of the output, or shown as a 'to be filled in' placeholder):")
         for k in sorted(set(TODOS)):

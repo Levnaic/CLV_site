@@ -15,13 +15,34 @@ prints the list of data that is still missing (`TODO – missing data`).
 Texts with languages are written as `{"de": "...", "en": "...", "it": "..."}`. Fill in all three. A
 missing English or Italian text falls back to German.
 
-Last updated: 2026-11-28.
+Last updated: 2026-12-01.
+
+---
+
+## What is left (short list, 2026-12-01)
+
+Before launch:
+
+- [ ] **Drink sizes are made up** (placeholders by the AI): put the real ones in `data/drinks.json`. Now: Sherry, Martini Bianco, Martini Rosso 5 cl; Campari Orange 0,2 l; coffee 0,2 l; espresso 3 cl; cappuccino 0,2 l; latte macchiato 0,3 l; tea 0,3 l; all longdrinks 0,3 l.
+- [ ] **Server logs:** read the real Caddy config on the server (command in `docs/deployment.md`, step 1). The privacy policy says no access logs are kept, so the site block (and anything it imports) must have no `log` line. Also check how long error logs are kept (journald).
+- [ ] **Hetzner:** who rents the server? Sign the data processing agreement (AVV). If it is not the owner, that person needs an AVV with the owner too.
+- [ ] **Photo:** written consent of the person shown, and permission from the photographer.
+- [ ] **E-mail:** make sure Antonio agrees that `petrillo1@web.de` is public, and send a test mail to it.
+- [ ] **DAZN and other sport:** the DAZN subscription must be a business one that allows public screening. Same for every other source used for other sport. Check that the plan includes the Saturday conference and Sunday Bundesliga matches. DAZN alone does not carry every Bundesliga match.
+- [ ] **Printed menu:** additives and allergen information.
+- [ ] **Employees** on 31 Dec 2025, and **gaming or betting machines** in the bar: can add legal duties.
+- [ ] **Legal check** of Impressum and Datenschutz by a qualified person (recommended).
+- [ ] **Italian review** by someone who speaks it well.
+- [ ] **Final check** on a phone and a computer.
+- [ ] **Go live:** server setup in `docs/deployment.md`, then `NOINDEX = False` in `build.py`.
+
+Later or optional: social media links; tram and bus lines after 13.12.2026; Champions League wording before 2027/28; the technical items in section 3 and the branch clean-up in section 4.
+
+Details are below and in `docs/legal-audit.md`.
 
 ---
 
 ## 1. Information the site needs from you
-
-A ready-to-send German message for Antonio is in `docs/nachricht-fehlende-daten.txt`. It asks only about the e-mail address, opening hours, spelling of the surname, trade register and VAT ID. Everything else in this file still has to be asked or checked separately.
 
 Tick each item once the value is in the file.
 
@@ -30,13 +51,18 @@ Tick each item once the value is in the file.
 | Done | What | Where (`data/site.json` unless noted) | Example / note |
 |---|---|---|---|
 | [x] | **Domain** | `site.domain` **and** `SITE_URL` in `build.py` | set: `https://cestlavie-frankfurt.de` (without www; www will redirect to it, see `docs/deployment.md`) |
-| [x] | **Owner or company name** (Impressum) | `legal.owner_name` | set: Antonio Petrilo. Registered on him; ask whether it is spelled with one or two "l" (in the message) |
-| [ ] | **Trade register entry**, if there is one | `legal.trade_register` | `Amtsgericht Frankfurt am Main, HRB 12345`; remove the line if there is none |
-| [ ] | **VAT ID**, if there is one | `legal.vat_id` | `DE123456789`; remove the line if there is none |
+| [x] | **Owner or company name** (Impressum) | `legal.owner_name` | set: Antonio Petrillo |
+| [x] | **Trade register entry** | `legal.trade_register` | set to `false` on 2026-12-01 at your request: the line is removed. If the business is registered after all, it must be added back |
+| [x] | **VAT ID** | `legal.vat_id` | `false` since 2026-12-01 (none yet). Add it if one is issued |
 | [x] | **Hosting provider** (privacy policy) | `legal.hosting_provider` | set: Hetzner Online GmbH |
-| [ ] | **E-mail address** | `contact.email` | shown on the contact page and in the Impressum, which generally needs one (§ 5 DDG). First ask whether the bar has its own address; publishing a private one needs consent |
+| [x] | **Wirtschafts-Identifikationsnummer** | `legal.economic_id` | `false` since 2026-12-01 (none known). Required in the Impressum as soon as one is issued |
+| [x] | **Server facts** for the privacy policy | `legal.server_location`, `legal.server_logs` | set 2026-12-01: Germany, no access logs (from `docs/deployment.md`). **Check on the real server** before launch |
+| [ ] | **Who rents the Hetzner server** (owner or someone else)? Sign the data processing agreement (AVV, Art. 28 GDPR) | Hetzner account → accounts.hetzner.com/account/dpa | if someone else runs the server for the bar, an AVV between the bar and that person is needed too |
+| [ ] | **Number of employees** (on 31 Dec of last year) | report only | decides the consumer-arbitration notice (§ 36 VSBG, more than 10), accessibility law (BFSG) and the data protection officer (20+). See `docs/legal-audit.md` |
+| [ ] | **Gaming machines or a sports-betting terminal** in the bar? | report only | if yes, the Impressum may need the permit authority; tell the developer |
+| [x] | **E-mail address** | `contact.email` | set 2026-12-01: `petrillo1@web.de` |
 | [x] | **Check the phone number** | `contact.phone`, `contact.whatsapp` | confirmed, WhatsApp on the same number |
-| [ ] | **Opening hours** | `hours.days`, then set `hours.confirmed` to `true` | provisional: 11:00–03:00 every day, open all week. Hours can change. Not confirmed yet, **but visitors already see these hours and the "open now" label**: confirm before launch |
+| [x] | **Opening hours** | `hours.days` | set 2026-12-01: 13:00–02:00 every day, `hours.confirmed` = `true` |
 | [x] | **Official name** | `name` | set: C'est la Vie Café & Sportsbar |
 
 ### 1.2 Photos
@@ -48,6 +74,7 @@ photo are switched off.
 |---|---|---|---|
 | [x] | Big photo at the top of the home page (bar with bartender and cocktails) | `hero-1600.webp`, `hero-960.webp` | in place, 1600 × 1200. Optional upgrade: a larger original, 2400 px wide or more |
 | [ ] | Consent of the person in the big photo to publish it (get it before launch, best in writing) | | |
+| [ ] | **Rights to the big photo**: who took it? Written permission to use it on the website and as preview image, and whether the photographer wants to be named | | copyright (UrhG); see `docs/legal-audit.md` |
 | [x] | `assets/shank.jpeg` (original of the big photo) is kept on this computer only: ignored by git, so it is not on GitHub or the server. Back it up yourself | | |
 | [x] | Unused pictures `hero-portrait.webp` and `hero.svg` deleted | | |
 | [x] | Preview image for WhatsApp, Facebook etc. (made from the big photo; it shows the same person, so the consent must cover it) | `og-image.jpg` | 1200 × 630 |
@@ -80,8 +107,9 @@ Until these are filled in, the site simply does not mention them.
 | [x] | **How do guests choose the music?** | `venue.music_choice_how` | set: ask at the bar |
 | [x] | **Price range** | `venue.price_range` | set: `€` (suggested by the AI from limited price data; change if wrong) |
 | [x] | Check the **sports list** (`sports.items`) | `sports.items`, then `sports.confirmed` to `true` | confirmed: football, basketball, Champions League, Bundesliga, internationals and major tournaments. Check that DAZN covers what the site promises |
-| [ ] | **Bundesliga promise** (before launch): the site says every matchday is shown live, but only DAZN is listed. From a web search summary (pages not opened), 2025–2029: DAZN has the Saturday conference and Sunday games, Sky has Friday and the single Saturday games. Does the bar have Sky? | `sports`, `sport1` in `data/i18n.json` | without Sky, reword in all three languages, e.g. "Saturday conference and Sunday matches live". Check the Champions League wording too |
+| [x] | **Sport texts** | `sport1`–`sport4` in `data/i18n.json` | 2026-12-01: DAZN is the subscription, other sport is shown too. Bundesliga and Champions League texts name DAZN only |
 | [ ] | **Public screening rights** (before launch): are the TV subscriptions allowed for showing in a bar? | with the provider | not checked |
+| [ ] | **Champions League from 2027/28**: media reports say DAZN loses the rights (Paramount+ and Amazon from 2027/28); today Amazon also has the Tuesday top game | `sport3`, ticker in `build.py` | reword before summer 2027 unless the bar has the new services. Source status in `docs/legal-audit.md` |
 | [x] | Check the **four events** | `events.items` | confirmed: all four happen occasionally, no drink specials or prizes |
 | [ ] | Optional: **more details per event** (day, time, price, prizes) | `events.items[].more` | de/en/it; the event card then opens to show the text |
 
@@ -89,8 +117,9 @@ Until these are filled in, the site simply does not mention them.
 
 | Done | What | Note |
 |---|---|---|
-| [ ] | **Legal check: food additives.** The footnote numbers 1–14 from the printed menu were removed at the owner's request. Ask whether the website menu must still declare additives (German law) | old numbers are in git history |
-| [x] | **Prices and sizes** | confirmed |
+| [ ] | **Legal check: food additives.** The footnote numbers 1–14 from the printed menu were removed at the owner's request. Ask whether the website menu must still declare additives (German law) | old numbers are in git history. Audit 2026-11-28: the menu in the bar must declare additives and allergens; the website (no online ordering) most likely not. Proposed: a one-line note under the menu, see `docs/legal-audit.md` |
+| [ ] | **Real drink sizes** | the sizes of aperitifs, hot drinks and longdrinks are placeholders (list at the top). Wrong sizes next to prices can be misleading (UWG/PAngV) |
+| [x] | **Prices** | confirmed (sizes: see the row above) |
 | [ ] | Check the **English and Italian drink names** and cocktail ingredients | |
 
 ### 1.5 Matches (`data/schedule.json`)
@@ -136,7 +165,8 @@ One entry per match you show. Past matches are hidden 3 hours after kick-off, bu
 
 ## 2. Before going live
 
-- [ ] **Legal check**: have the Impressum and Datenschutz (and their English and Italian versions) checked by someone qualified. The German texts are the binding ones.
+- [ ] **Legal check**: have the Impressum and Datenschutz (and their English and Italian versions) checked by someone qualified. The German texts are the binding ones. The audit of 2026-11-28 (`docs/legal-audit.md`) lists what a lawyer should look at.
+- [ ] **Legal placeholders**: every "[wird ergänzt: …]" on the legal pages must be filled (or the line set to `false`). `python3 build.py` stops with an error while one is left and `NOINDEX = False`.
 - [ ] **Italian review**: a native speaker should read every Italian text. They were written by the AI and not checked by a person: the `"it"` blocks in `data/i18n.json`, `data/site.json` and `data/drinks.json`.
 - [ ] **Final check** (again after the changes of 2026-11-28) of the finished site on a computer and a phone (no automated tests, by your choice). Checked in a headless browser on 2026-11-26; the layout and photo viewer with the photo switches on are still unchecked.
 - [ ] **Deployment**: the server, HTTPS and the domain are ready. Do the one-time setup in `docs/deployment.md` (steps 1–5), then go live (step 6).
@@ -158,10 +188,10 @@ Nice to have:
 - [ ] Update `README.md`: it calls the images placeholders and lists the hidden schedule page as generated. Delete the outdated AI prompt.
 - [ ] Delete the unused texts `ogDescription`, `navVisit`, `navContact`, `faqNav` in `data/i18n.json` (all three languages).
 - [ ] Add a "page not found" page and point the web server to it.
+- [ ] Map notice on the contact page (`mapText`): add a link to the privacy policy (section 4) next to "Karte laden" (from the legal audit; texts in all three languages).
 
 ## 4. Repository clean-up
 
-- [ ] Merge branch `hero` (owner data, hidden schedule, new hero photo) into `main` and push. A push to `main` starts the Deploy workflow (it only builds until `DEPLOY_ENABLED` is `true`).
 - [x] `drinks-menu-merge` merged into `main`.
 - [ ] Delete the old branches on GitHub that are already in `main`: `design-eintracht`, `drinks-menu-merge`, `final-redesign`, `light-tema-jaka-akcenat`, `nav-page-links`, `seo-music-beer-nearby`.
 - [ ] Decide what happens with the branches that are not in `main` (`design-pub`, `design-neon`, `design-modern`, `design-editorial`, `redesign`, `theme-italy`, `theme-neon`, `theme-ocean`, `theme-sunset`): keep, delete or reuse parts. The red, black and white matchday design on `main` is the chosen one.

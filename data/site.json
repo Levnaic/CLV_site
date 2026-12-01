@@ -23,7 +23,7 @@
   "contact": {
     "phone": "+491744800000",
     "whatsapp": "491744800000",
-    "email": "TODO: E-Mail-Adresse"
+    "email": "petrillo1@web.de"
   },
   "social": {
     "instagram": {
@@ -41,36 +41,36 @@
     "google_business_profile": "https://www.google.com/maps/place/C'est+la+Vie+Caf%C3%A9+%26+Sportsbar/@50.0840074,8.645963,16z/data=!4m6!3m5!1s0x47bd0b8c362376bf:0x5ab482bcaa42f907!8m2!3d50.0840074!4d8.6498803!16s%2Fg%2F11bw6292pc?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D"
   },
   "hours": {
-    "confirmed": false,
-    "note": "Vorläufige Zeiten laut Interview vom 2026-11-26, noch zu bestätigen. Solange confirmed=false, kommen die Zeiten NICHT ins Schema (openingHoursSpecification).",
+    "confirmed": true,
+    "note": "Täglich 13:00–02:00, bestätigt am 2026-12-01.",
     "days": {
       "Monday": {
-        "open": "11:00",
-        "close": "03:00"
+        "open": "13:00",
+        "close": "02:00"
       },
       "Tuesday": {
-        "open": "11:00",
-        "close": "03:00"
+        "open": "13:00",
+        "close": "02:00"
       },
       "Wednesday": {
-        "open": "11:00",
-        "close": "03:00"
+        "open": "13:00",
+        "close": "02:00"
       },
       "Thursday": {
-        "open": "11:00",
-        "close": "03:00"
+        "open": "13:00",
+        "close": "02:00"
       },
       "Friday": {
-        "open": "11:00",
-        "close": "03:00"
+        "open": "13:00",
+        "close": "02:00"
       },
       "Saturday": {
-        "open": "11:00",
-        "close": "03:00"
+        "open": "13:00",
+        "close": "02:00"
       },
       "Sunday": {
-        "open": "11:00",
-        "close": "03:00"
+        "open": "13:00",
+        "close": "02:00"
       }
     }
   },
@@ -203,10 +203,15 @@
     ]
   },
   "legal": {
-    "owner_name": "Antonio Petrilo",
-    "trade_register": "TODO: Handelsregister (falls vorhanden)",
-    "vat_id": "TODO: USt-IdNr. (falls vorhanden)",
-    "hosting_provider": "Hetzner Online GmbH"
+    "note": "Impressum/Datenschutz: a TODO value is shown there as a visible '[wird ergänzt: …]' placeholder, and the build fails once NOINDEX is False. trade_register, vat_id and economic_id: set to false if the business has none (the line is then removed). server_location and server_logs: plain text or {de, en, it}.",
+    "owner_name": "Antonio Petrillo",
+    "trade_register": false,
+    "vat_id": false,
+    "economic_id": false,
+    "hosting_provider": "Hetzner Online GmbH",
+    "hosting_address": "Industriestr. 25, 91710 Gunzenhausen",
+    "server_location": {"de": "Deutschland", "en": "Germany", "it": "Germania"},
+    "server_logs": {"de": "Für diese Website werden keine Zugriffsprotokolle geführt. Bei Fehlern kann der Webserver technische Meldungen speichern, die auch deine IP-Adresse enthalten können. Sie dienen nur der Fehlersuche und werden automatisch überschrieben, wenn der dafür vorgesehene Speicherplatz voll ist.", "en": "No access logs are kept for this website. If an error occurs, the web server may store technical messages, which can include your IP address. They are used only to find faults and are overwritten automatically when the storage set aside for them is full.", "it": "Per questo sito non vengono tenuti registri degli accessi. In caso di errore il server web può salvare messaggi tecnici, che possono contenere anche il tuo indirizzo IP. Servono solo a individuare i guasti e vengono sovrascritti automaticamente quando lo spazio previsto è pieno."}
   },
   "images": {
     "og_image": "assets/img/og-image.jpg: 1200×630, aus dem großen Foto erstellt",

@@ -7,7 +7,7 @@ Static site (HTML/CSS/vanilla JS). All HTML pages are **generated** by `build.py
 
 | Path | Purpose |
 |---|---|
-| `data/site.json` | All business facts (address, phone, hours, venue facts, social links, legal data). Values starting with `TODO` are missing and are left out of the output. |
+| `data/site.json` | All business facts (address, phone, hours, venue facts, social links, legal data). Values starting with `TODO` are missing and are left out of the output, except on the Impressum and Datenschutz pages, which show a visible "[wird ergänzt: …]" placeholder (the build fails on one when `NOINDEX` is `False`). |
 | `data/drinks.json` | Drinks menu (DE/EN names, sizes, prices). |
 | `data/i18n.json` | All page texts in German, English and Italian. |
 | `data/schedule.json` | Match schedule (see below). |

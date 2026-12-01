@@ -170,18 +170,22 @@
             "en": "Coffee",
             "it": "Caffè"
           },
+          "size": "0,2 l",
           "price": 3.0
         },
         {
           "name": "Espresso",
+          "size": "3 cl",
           "price": 2.5
         },
         {
           "name": "Cappuccino",
+          "size": "0,2 l",
           "price": 3.3
         },
         {
           "name": "Latte Macchiato",
+          "size": "0,3 l",
           "price": 3.9
         },
         {
@@ -190,6 +194,7 @@
             "en": "Tea",
             "it": "Tè"
           },
+          "size": "0,3 l",
           "price": 2.4
         }
       ]
@@ -237,22 +242,22 @@
         },
         {
           "name": "Sherry",
-          "size": "0,4 l",
+          "size": "5 cl",
           "price": 6.0
         },
         {
           "name": "Martini Bianco",
-          "size": "0,4 l",
+          "size": "5 cl",
           "price": 5.0
         },
         {
           "name": "Martini Rosso",
-          "size": "0,4 l",
+          "size": "5 cl",
           "price": 5.0
         },
         {
           "name": "Campari Orange",
-          "size": "0,4 l",
+          "size": "0,2 l",
           "price": 7.0
         }
       ]
@@ -268,22 +273,27 @@
       "items": [
         {
           "name": "Jacky Cola",
+          "size": "0,3 l",
           "price": 8.0
         },
         {
           "name": "Vodka Red Bull",
+          "size": "0,3 l",
           "price": 8.0
         },
         {
           "name": "Vodka Lemon",
+          "size": "0,3 l",
           "price": 8.0
         },
         {
           "name": "Gin Tonic",
+          "size": "0,3 l",
           "price": 8.0
         },
         {
           "name": "Red Gin Melon",
+          "size": "0,3 l",
           "price": 8.0,
           "description": {
             "de": "Red Bull Red Edition, Gin",
