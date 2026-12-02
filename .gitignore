@@ -64,3 +64,7 @@ npm-debug.log*
 
 # Original photo: kept on this computer only, never committed
 /assets/shank.jpeg
+
+# local helper scripts and their reports
+scripts/
+report.html
