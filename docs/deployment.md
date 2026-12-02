@@ -189,15 +189,29 @@ From now on, every push to `main` and every daily run updates `/var/www/cestlavi
 3. Replace **only** the block(s) for `cestlavie-frankfurt.de` and `www.cestlavie-frankfurt.de`
    (the "Coming soon" block) with the two blocks below. Do not touch other blocks or the global
    options block at the top. If the old block has lines you added on purpose (for example `log`),
-   keep them in the new `cestlavie-frankfurt.de` block.
-   Exception: the privacy policy says no access logs are kept, so do **not** keep a `log` line (or first
-   change `legal.server_logs` in `data/site.json`). Each domain may appear in only one block.
+   keep them in the new `cestlavie-frankfurt.de` block, but only if they match the privacy policy
+   (`legal.server_logs` in `data/site.json`: anonymised access log, 7 days). Each domain may appear in
+   only one block.
 
    ```caddyfile
    cestlavie-frankfurt.de {
    	root * /var/www/cestlavie
    	encode zstd gzip
    	file_server
+   	log {
+   		output file /var/log/caddy/cestlavie.access.log {
+   			mode 0644
+   		}
+   		format filter {
+   			wrap json
+   			fields {
+   				request>remote_ip replace 0.0.0.0
+   				request>client_ip replace 0.0.0.0
+   				request>remote_port delete
+   				request>headers>Cookie delete
+   			}
+   		}
+   	}
    	header {
    		X-Content-Type-Options "nosniff"
    		Referrer-Policy "strict-origin-when-cross-origin"
@@ -227,6 +241,54 @@ From now on, every push to `main` and every daily run updates `/var/www/cestlavi
 
 Back to "Coming soon" at any time: `sudo cp /etc/caddy/Caddyfile.before-launch /etc/caddy/Caddyfile`,
 then `sudo systemctl reload caddy`.
+
+## Visitor numbers (anonymous, free, no script on the site)
+
+No tracking script, no cookies, no third party. The Caddy `log` block in step 6 writes one line per
+page view with the IP address replaced by `0.0.0.0`. Because of that, "unique visitors" are not
+possible: you get **page views per page and day**, which is enough for a bar site.
+
+On the server, once (needs your sudo password, run it yourself):
+
+```sh
+sudo apt install goaccess
+sudo mkdir -p /var/log/caddy
+sudo chown caddy:caddy /var/log/caddy
+sudo nano /etc/logrotate.d/cestlavie
+```
+
+File content:
+
+```text
+/var/log/caddy/cestlavie.access.log {
+	daily
+	rotate 7
+	copytruncate
+	missingok
+	notifempty
+}
+```
+
+`rotate 7` keeps 7 days and deletes older files. This is the "7 days" in the privacy policy. If you
+change it, change `legal.server_logs` too. Then do the Caddy check and reload from step 6.
+
+Look at the numbers from your PC. The report is built on the server and only the finished HTML comes
+back (no IPs in it, and the temporary copy on the server is deleted):
+
+```sh
+ssh you@cestlavie-frankfurt.de "sed 's/\"remote_ip\"/\"client_ip\"/' /var/log/caddy/cestlavie.access.log* | goaccess - --log-format=CADDY --ignore-crawlers -o /tmp/report.html; cat /tmp/report.html; rm -f /tmp/report.html" > report.html
+xdg-open report.html
+```
+
+Why it looks like this:
+- GoAccess needs a valid IP in every line, so the filter writes `0.0.0.0`, not an empty value.
+- GoAccess' Caddy format reads the IP from `client_ip`, but Caddy logs `remote_ip`: the `sed` renames it.
+- The log file must be readable without `sudo` (`mode 0644` in the Caddyfile). `ssh ... sudo` cannot ask for a password.
+- Never empty the log with `truncate`: Caddy keeps writing at the old position and fills the file with
+  zero bytes. Remove the file and run `sudo systemctl restart caddy` instead.
+- `copytruncate` in the logrotate file may cause the same zero bytes. Test it once with
+  `sudo logrotate -f /etc/logrotate.d/cestlavie` and check that the new log still parses.
+- `--ignore-crawlers` also hides `curl` tests. Use a browser tab to test.
 
 ## Switch off, roll back
 

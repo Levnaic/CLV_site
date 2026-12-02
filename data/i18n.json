@@ -108,7 +108,7 @@
       {
         "h": "2. Das Wichtigste in Kürze",
         "p": [
-          "Diese Website ist ein reines Informationsangebot. Es gibt keine Benutzerkonten, keine Formulare, keine Cookies, keine Analyse- oder Tracking-Werkzeuge und keine Werbung. Schriften, Bilder und Skripte kommen von unserem eigenen Server. Inhalte anderer Anbieter werden nur geladen, wenn du das selbst auslöst (Karte, Links zu anderen Websites).",
+          "Diese Website ist ein reines Informationsangebot. Es gibt keine Benutzerkonten, keine Formulare, keine Cookies, keine Tracking-Werkzeuge von Dritten und keine Werbung. Besucherzahlen ermitteln wir nur aus den anonymisierten Server-Protokollen (Abschnitt 3). Schriften, Bilder und Skripte kommen von unserem eigenen Server. Inhalte anderer Anbieter werden nur geladen, wenn du das selbst auslöst (Karte, Links zu anderen Websites).",
           "Auf dein Widerspruchsrecht weisen wir in Abschnitt 10 besonders hin."
         ]
       },
@@ -388,7 +388,7 @@
       {
         "h": "2. In brief",
         "p": [
-          "This website only provides information. There are no user accounts, no forms, no cookies, no analytics or tracking tools and no advertising. Fonts, images and scripts come from our own server. Content from other providers is only loaded when you trigger it yourself (map, links to other websites).",
+          "This website only provides information. There are no user accounts, no forms, no cookies, no third-party tracking tools and no advertising. We count visitors only from the anonymised server logs (section 3). Fonts, images and scripts come from our own server. Content from other providers is only loaded when you trigger it yourself (map, links to other websites).",
           "Your right to object is highlighted in section 10."
         ]
       },
@@ -668,7 +668,7 @@
       {
         "h": "2. In breve",
         "p": [
-          "Questo sito offre solo informazioni. Non ci sono account utente, moduli, cookie, strumenti di analisi o tracciamento né pubblicità. Caratteri, immagini e script provengono dal nostro server. I contenuti di altri fornitori vengono caricati solo se sei tu a richiederlo (mappa, link ad altri siti).",
+          "Questo sito offre solo informazioni. Non ci sono account utente, moduli, cookie, strumenti di tracciamento di terzi né pubblicità. Contiamo i visitatori solo dai registri anonimizzati del server (sezione 3). Caratteri, immagini e script provengono dal nostro server. I contenuti di altri fornitori vengono caricati solo se sei tu a richiederlo (mappa, link ad altri siti).",
           "Il tuo diritto di opposizione è evidenziato nella sezione 10."
         ]
       },
